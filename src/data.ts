@@ -14,12 +14,12 @@ export const biodata: Biodata = {
   ],
   interests: ['Musik', 'Coding', 'Teknologi'],
   skills: [
-    { name: 'PHP', note: 'Backend' },
-    { name: 'SQL', note: 'Database' },
-    { name: 'AI', note: 'Tools & Exploration' },
-    { name: 'Laravel', note: 'Backend' },
-    { name: 'React', note: 'Frontend' },
-    { name: 'TypeScript', note: 'Frontend' },
+    { name: 'PHP', note: 'Backend Development' },
+    { name: 'SQL', note: 'Query & Data Management' },
+    { name: 'AI', note: 'AI-assisted Development' },
+    { name: 'Database', note: 'Database Design' },
+    { name: 'React', note: 'Frontend Development' },
+    { name: 'TypeScript', note: 'Type-safe JavaScript' },
   ],
   projects: [
     {
