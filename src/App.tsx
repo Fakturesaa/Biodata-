@@ -1,26 +1,25 @@
-import './Biodata.css'
-import profilePhoto from './assets/img/pfp.png'
-import { biodata } from './data'
-import { ProfileSection } from './components/ProfileSection'
-import { ProjectsSection, SkillsSection } from './components/PortfolioSections'
-import { SiteFooter } from './components/SiteFooter'
+import "./App.css";
+import ProfileCard from "./components/ProfileCard";
+import BiodataCard from "./components/BiodataCard";
+import HobbyCard from "./components/HobbyCard";
+import ProjectCard from "./components/ProjectCard";
 
 function App() {
-  return (
-    <main className="page-shell">
-      <header className="topbar">
-        <a className="wordmark" href="#home" aria-label="Beranda biodata">
-          bio<span>.</span>
-        </a>
-        <span className="topbar-note">PROFIL PRIBADI <span>2026</span></span>
-      </header>
+    return (
+        <main className="container">
+            <ProfileCard/>
+            <div className="content-grid">
+                <BiodataCard/>
+                <HobbyCard/>
+            </div>
 
-      <ProfileSection biodata={biodata} photo={profilePhoto} />
-      <SkillsSection biodata={biodata} />
-      <ProjectsSection biodata={biodata} />
-      <SiteFooter biodata={biodata} />
-    </main>
-  )
+            <ProjectCard/>
+
+            <footer>
+                &copy; 2026 Anif Fakturesa Ravael. All rights reserved.
+            </footer>
+        </main>
+    );
 }
 
-export default App
+export default App;
